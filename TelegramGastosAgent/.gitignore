@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+Data/gastos.json
+temp/
+*.jpg
+*.png
+*.jpeg

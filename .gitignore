@@ -1,0 +1,61 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# Secrets y configuración
+.env
+appsettings.*.json
+!appsettings.json
+secrets.json
+
+# Datos locales
+data/
+*.json
+!TelegramGastosAgent/*.csproj
+
+# Temporales
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Imagenes temporales de tickets
+tickets/
+*.jpg
+*.png
+*.jpeg
+!docs/screenshots/*.png
